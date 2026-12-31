@@ -3,210 +3,149 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ForWebsquare5 - 웹스퀘어5(WebSquare5) VS Code 확장</title>
-  <meta name="description" content="웹스퀘어5(WebSquare5) 화면 XML을 VS Code에서 디자이너로 편집하는 무료 오픈소스 확장입니다. 스크립트 자동완성, MyBatis 편집, API 테스트, ERD를 지원합니다.">
+  <title>castle-bird - 웹스퀘어5·넥사크로 N VS Code 확장</title>
+  <meta name="description" content="SI 현장에서 많이 쓰는 웹스퀘어5(WebSquare5)와 넥사크로 N(Nexacro N) 화면을 VS Code에서 편집하는 무료 오픈소스 확장입니다.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://castle-bird.github.io/">
-  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
-  <link rel="alternate icon" type="image/png" href="./assets/logo.png">
+  <link rel="icon" type="image/png" href="./assets/castle-bird.png">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="./styles.css">
-
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:site_name" content="ForWebsquare5">
-  <meta property="og:title" content="ForWebsquare5 - 웹스퀘어5(WebSquare5) VS Code 확장">
-  <meta property="og:description" content="웹스퀘어5(WebSquare5) 화면 XML을 VS Code에서 디자이너로 편집하는 무료 오픈소스 확장입니다. 스크립트 자동완성, MyBatis 편집, API 테스트, ERD를 지원합니다.">
+  <meta property="og:site_name" content="castle-bird">
+  <meta property="og:title" content="castle-bird - 웹스퀘어5·넥사크로 N VS Code 확장">
+  <meta property="og:description" content="SI 현장에서 많이 쓰는 웹스퀘어5(WebSquare5)와 넥사크로 N(Nexacro N) 화면을 VS Code에서 편집하는 무료 오픈소스 확장입니다.">
   <meta property="og:url" content="https://castle-bird.github.io/">
-  <meta property="og:image" content="https://castle-bird.github.io/assets/main.png">
-  <meta property="og:image:type" content="image/png">
+  <meta property="og:image" content="https://castle-bird.github.io/assets/websquare5/main.png">
   <meta property="og:image:width" content="2560">
   <meta property="og:image:height" content="1380">
-  <meta property="og:image:alt" content="VS Code에서 ForWebsquare5로 대시보드 화면을 편집하는 모습">
+  <meta property="og:image:alt" content="VS Code에서 화면을 편집하는 모습">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ForWebsquare5 - 웹스퀘어5(WebSquare5) VS Code 확장">
-  <meta name="twitter:description" content="웹스퀘어5(WebSquare5) 화면 XML을 VS Code에서 디자이너로 편집하는 무료 오픈소스 확장입니다. 스크립트 자동완성, MyBatis 편집, API 테스트, ERD를 지원합니다.">
-  <meta name="twitter:image" content="https://castle-bird.github.io/assets/main.png">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://castle-bird.github.io/#website",
-        "url": "https://castle-bird.github.io/",
-        "name": "ForWebsquare5",
-        "alternateName": [
-          "웹스퀘어5 VS Code 확장",
-          "WebSquare5 VS Code Extension"
-        ],
-        "inLanguage": "ko"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://castle-bird.github.io/#app",
-        "name": "ForWebsquare5",
-        "description": "웹스퀘어5(WebSquare5) 화면 XML을 VS Code에서 디자이너로 편집하는 무료 오픈소스 확장입니다. 스크립트 자동완성, MyBatis 편집, API 테스트, ERD를 지원합니다.",
-        "url": "https://castle-bird.github.io/",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Windows",
-        "softwareRequirements": "Visual Studio Code, WebSquare5",
-        "inLanguage": "ko",
-        "isAccessibleForFree": true,
-        "license": "https://github.com/castle-bird/ForWebsquare5/blob/main/LICENSE",
-        "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5",
-        "installUrl": "https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5",
-        "releaseNotes": "https://github.com/castle-bird/ForWebsquare5/releases",
-        "image": "https://castle-bird.github.io/assets/logo.png",
-        "screenshot": [
-          "https://castle-bird.github.io/assets/main.png",
-          "https://castle-bird.github.io/assets/code-script.png"
-        ],
-        "featureList": [
-          "화면 XML 디자이너",
-          "WebSquare API 자동완성",
-          "Java·MyBatis 연결 파일 편집",
-          "Submission 기반 API 테스트",
-          "ERD와 데이터 흐름"
-        ],
-        "sameAs": [
-          "https://github.com/castle-bird/ForWebsquare5",
-          "https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5"
-        ],
-        "author": {
-          "@type": "Person",
-          "name": "castle-bird",
-          "url": "https://github.com/castle-bird"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "KRW"
-        }
-      }
-    ]
+    "@type": "WebSite",
+    "@id": "https://castle-bird.github.io/#website",
+    "url": "https://castle-bird.github.io/",
+    "name": "castle-bird",
+    "description": "SI 화면 개발 도구를 위한 VS Code 확장",
+    "inLanguage": "ko"
   }
   </script>
   <script src="./main.js" defer></script>
 </head>
 <body>
-  <header class="top"><div class="wrap header">
-    <a class="brand" href="./" aria-label="ForWebsquare5 홈"><img src="./assets/logo.svg" alt="" width="38" height="24">ForWebsquare5</a>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="./index.html">castle-bird</a>
     <nav aria-label="주 메뉴">
-      <a href="#features">기능</a>
-      <a href="#start">시작하기</a>
-      <a href="https://github.com/castle-bird/ForWebsquare5">GitHub</a>
+      <a class="w" href="./forwebsquare5/index.html">ForWebsquare5</a>
+      <a class="n" href="./fornexacron/index.html">ForNexacroN</a>
+      <a class="gh" href="https://github.com/castle-bird">GitHub</a>
     </nav>
   </div></header>
 
   <main>
-    <section class="wrap hero">
-      <div>
-        <h1><span>ForWebsquare5</span> WebSquare5 화면을 VS&nbsp;Code에서 편집하세요</h1>
-        <p class="lead">웹스퀘어5 화면 XML을 눈으로 보면서 고치는 무료 오픈소스 확장입니다.</p>
-        <div class="actions">
-          <a class="button" href="https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5">설치하기</a>
-          <a class="button quiet" href="https://github.com/castle-bird/ForWebsquare5"><svg class="gh" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub에서 보기</a>
+    <section class="wrap intro">
+      <h1>웹스퀘어5와 넥사크로 N 화면을<br>VS&nbsp;Code에서 편집하세요</h1>
+      <p class="lead">SI 현장에서 많이 쓰는 화면 개발 도구를 위한 VS Code 확장을 만듭니다. 무료이고 소스도 공개합니다.</p>
+    </section>
+
+    <section class="wrap doors" aria-label="확장 고르기">
+      <article class="door w">
+        <div>
+          <h2><a href="./forwebsquare5/index.html">ForWebsquare5</a></h2>
+          <p>웹스퀘어5 화면 XML을 눈으로 보면서 고칩니다.</p>
         </div>
-        <ul class="badges" aria-label="프로젝트 지표">
-          <li><a href="https://github.com/castle-bird/ForWebsquare5"><img src="https://img.shields.io/github/stars/castle-bird/ForWebsquare5?label=stars&amp;logo=github&amp;style=flat&amp;labelColor=3b4252&amp;color=1670cf" alt="GitHub 별 수" height="24"></a></li>
-          <li><a href="https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5"><img src="https://vsmarketplacebadges.dev/installs-short/castle-bird.for-websquare5.svg?label=installs&amp;style=flat&amp;labelColor=3b4252&amp;color=1670cf" alt="VS Code 설치 수" height="24"></a></li>
-          <li><a href="https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5"><img src="https://vsmarketplacebadges.dev/version-short/castle-bird.for-websquare5.svg?label=version&amp;style=flat&amp;labelColor=3b4252&amp;color=1670cf" alt="최신 버전" height="24"></a></li>
-        </ul>
+        <span class="tile"><img src="./assets/websquare5/logo.svg" alt="" width="926" height="592"></span>
+        <div class="actions">
+          <a class="button" href="https://marketplace.visualstudio.com/items?itemName=castle-bird.for-websquare5" aria-label="ForWebsquare5 설치하기">설치하기</a>
+          <a class="button line" href="./forwebsquare5/index.html" aria-label="ForWebsquare5 자세히 보기">자세히 보기</a>
+        </div>
+        <img class="shot" src="./assets/websquare5/design.jpg" alt="ForWebsquare5로 연 사용자 관리 화면" width="1280" height="760">
+      </article>
+      <article class="door n">
+        <div>
+          <h2><a href="./fornexacron/index.html">ForNexacroN</a><small>미리보기</small></h2>
+          <p>넥사크로 N 화면 XFDL을 눈으로 보면서 고칩니다.</p>
+        </div>
+        <span class="tile"><img src="./assets/nexacron/logo.svg" alt="" width="210" height="162"></span>
+        <div class="actions">
+          <a class="button" href="https://marketplace.visualstudio.com/items?itemName=castle-bird.for-nexacro-n" aria-label="ForNexacroN 설치하기">설치하기</a>
+          <a class="button line" href="./fornexacron/index.html" aria-label="ForNexacroN 자세히 보기">자세히 보기</a>
+        </div>
+        <img class="shot" src="./assets/nexacron/design.jpg" alt="ForNexacroN으로 연 사용자 관리 화면" width="1280" height="760">
+      </article>
+    </section>
+
+    <section class="wrap section">
+      <div class="demo-head">
+        <div>
+          <h2>도구가 달라도 일하는 방법은 같습니다</h2>
+          <p class="lead">같은 사용자 관리 화면을 두 확장에서 같은 순서로 작업했습니다.</p>
+        </div>
+        <div class="switch" role="tablist" aria-label="영상으로 볼 확장">
+          <button type="button" role="tab" id="tab-w" aria-controls="demo-w" aria-selected="true"><img src="./assets/websquare5/logo.svg" alt="" width="926" height="592">웹스퀘어5</button>
+          <button type="button" role="tab" id="tab-n" aria-controls="demo-n" aria-selected="false" tabindex="-1"><img src="./assets/nexacron/logo.svg" alt="" width="210" height="162">넥사크로 N</button>
+        </div>
       </div>
-      <img class="mark" src="./assets/logo.svg" alt="" width="926" height="592">
+      <div class="demo w" id="demo-w" role="tabpanel" aria-labelledby="tab-w" data-tool="websquare5">
+        <ul>
+          <li><button type="button" data-task="design" aria-pressed="true"><strong>화면 편집</strong><span>팔레트에서 버튼을 넣고 글자와 class를 바꿉니다. 바뀐 태그는 Source에서 바로 확인합니다.</span></button></li>
+          <li><button type="button" data-task="script" aria-pressed="false"><strong>Script</strong><span>공통 JS 함수를 자동완성하고, 파라미터 설명을 보면서 채웁니다.</span></button></li>
+          <li><button type="button" data-task="api" aria-pressed="false"><strong>API 테스트</strong><span>Submission이 요청으로 준비되어 있습니다. 보내고 JSON 응답을 확인합니다.</span></button></li>
+          <li><button type="button" data-task="flow" aria-pressed="false"><strong>데이터 흐름</strong><span>어떤 dataMap을 보내고 어떤 dataList로 받는지 그림으로 그립니다.</span></button></li>
+        </ul>
+        <figure class="clip"><video src="./assets/websquare5/design.mp4" poster="./assets/websquare5/design.jpg" width="1280" height="760" aria-label="팔레트에서 버튼을 넣고 글자와 class를 바꿉니다. 바뀐 태그는 Source에서 바로 확인합니다." muted loop playsinline controls preload="none"></video></figure>
+      </div>
+      <div class="demo n" id="demo-n" role="tabpanel" aria-labelledby="tab-n" data-tool="nexacron" hidden>
+        <ul>
+          <li><button type="button" data-task="design" aria-pressed="true"><strong>화면 편집</strong><span>팔레트에서 버튼을 놓고 안내선에 맞춰 옮깁니다. 바뀐 태그는 Source에서 바로 확인합니다.</span></button></li>
+          <li><button type="button" data-task="script" aria-pressed="false"><strong>Script</strong><span>공통 .xjs 함수를 자동완성하고, 파라미터 설명을 보면서 채웁니다.</span></button></li>
+          <li><button type="button" data-task="api" aria-pressed="false"><strong>API 테스트</strong><span>transaction이 요청으로 준비되어 있습니다. 보내고 Dataset 응답을 표로 확인합니다.</span></button></li>
+          <li><button type="button" data-task="flow" aria-pressed="false"><strong>데이터 흐름</strong><span>어떤 Dataset을 보내고 어떤 Dataset으로 받는지 그림으로 그립니다.</span></button></li>
+        </ul>
+        <figure class="clip"><video src="./assets/nexacron/design.mp4" poster="./assets/nexacron/design.jpg" width="1280" height="760" aria-label="팔레트에서 버튼을 놓고 안내선에 맞춰 옮깁니다. 바뀐 태그는 Source에서 바로 확인합니다." muted loop playsinline controls preload="none"></video></figure>
+      </div>
     </section>
 
-    <a class="wrap shot" href="./assets/main.png" title="원본 크기로 보기"><img src="./assets/main.png" alt="VS Code에서 ForWebsquare5로 대시보드 화면을 편집하는 모습" width="2560" height="1380"></a>
-
-    <section id="features" class="wrap section">
-      <h2>익숙한 화면 편집을 그대로</h2>
-      <ul class="panels">
-        <li>
-          <img src="./assets/panel-palette.png" alt="자주 쓰는 컴포넌트가 즐겨찾기에 모인 팔레트" width="354" height="389" loading="lazy">
-          <h3>팔레트</h3>
-          <p>컴포넌트를 검색하고, 자주 쓰는 것은 즐겨찾기에 모아둡니다.</p>
-        </li>
-        <li>
-          <img src="./assets/panel-property.png" alt="선택한 그룹의 속성을 보여주는 Property 패널" width="452" height="497" loading="lazy">
-          <h3>속성과 이벤트</h3>
-          <p>고른 컴포넌트의 속성, 이벤트, 스타일을 표에서 바로 고칩니다.</p>
-        </li>
-        <li>
-          <img src="./assets/panel-outline.png" alt="화면의 컴포넌트 구조를 보여주는 Outline 패널" width="454" height="499" loading="lazy">
-          <h3>화면 구조</h3>
-          <p>컴포넌트 트리에서 찾고, 끌어서 순서와 위치를 옮깁니다.</p>
-        </li>
-      </ul>
+    <section class="wrap compare">
+      <h2>한눈에 비교하기</h2>
+      <div class="table" tabindex="0" role="region" aria-label="두 확장 비교">
+        <table>
+          <thead><tr><th scope="col"><span class="sr">항목</span></th><th scope="col" class="w">ForWebsquare5</th><th scope="col" class="n">ForNexacroN</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">편집하는 화면</th><td>웹스퀘어5 화면 <code>.xml</code></td><td>넥사크로 N 화면 <code>.xfdl</code>, 공통 스크립트 <code>.xjs</code></td></tr>
+            <tr><th scope="row">서버 요청</th><td>Submission</td><td>transaction, DataObject</td></tr>
+            <tr><th scope="row">응답 확인</th><td>JSON 본문, 헤더, 쿠키</td><td>SSV·XML·JSON을 Dataset 표로, 헤더, 쿠키</td></tr>
+            <tr><th scope="row">화면 미리보기</th><td>프로젝트 CSS를 적용한 화면을 브라우저로</td><td>로컬 SDK로 빌드한 실제 화면을 브라우저로</td></tr>
+            <tr><th scope="row">산출물 만들기</th><td>저장하면 wpack 변환</td><td>현재 파일 또는 전체 Generate</td></tr>
+            <tr><th scope="row">필요한 설치본</th><td>웹스퀘어5가 설치된 Eclipse 또는 WebSquare Studio</td><td>Windows와 Nexacro N 24</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <section class="tint">
+    <section class="facts" aria-labelledby="facts-title">
       <div class="wrap section">
-        <h2>화면 뒤의 코드까지</h2>
-        <ul class="shots">
-          <li class="wide">
-            <img src="./assets/code-script.png" alt="Script 탭에서 공통 JS 함수를 자동완성하고 오른쪽 JS API 패널에서 함수 목록을 보는 모습" width="1548" height="798" loading="lazy">
-            <h3>Script</h3>
-            <p>WebSquare API와 프로젝트 공통 JS를 자동완성하고, 설명과 파라미터를 바로 보여줍니다.</p>
-          </li>
-          <li>
-            <img src="./assets/code-mybatis.png" alt="MyBatis 매퍼 XML에서 SQL 키워드를 자동완성하는 모습" width="720" height="359" loading="lazy">
-            <h3>Java · MyBatis</h3>
-            <p>화면에 연결된 Java와 매퍼 XML을 탭에서 편집합니다. SQL 키워드도 자동완성합니다.</p>
-          </li>
-          <li>
-            <img src="./assets/code-api.png" alt="API 탭에서 Submission 요청의 JSON 본문을 편집하는 모습" width="720" height="359" loading="lazy">
-            <h3>API 테스트</h3>
-            <p>Submission으로 요청을 만들어 보내고, 응답과 쿠키를 확인합니다.</p>
-          </li>
-          <li class="wide">
-            <img src="./assets/code-flow.png" alt="요청 dataMap에서 Controller를 거쳐 응답 dataList로 이어지는 데이터 흐름 그림" width="1372" height="291" loading="lazy">
-            <h3>데이터 흐름</h3>
-            <p>Submission마다 어떤 데이터를 보내고 받는지 그림으로 정리합니다.</p>
-          </li>
-        </ul>
-        <dl class="list">
-          <div><dt>ERD</dt><dd>매퍼 SQL에서 사용 테이블과 조인 관계를 찾아 그림으로 정리합니다.</dd></div>
-          <div><dt>id 바꾸기</dt><dd>컴포넌트 id를 바꾸면 바인딩과 Script의 참조도 함께 바뀝니다.</dd></div>
-          <div><dt>저장과 변환</dt><dd>저장하면 wpack 변환까지 실행합니다. EUC-KR 화면도 선언된 인코딩 그대로 저장합니다.</dd></div>
+        <h2 id="facts-title">안심하고 써 보세요</h2>
+        <dl>
+          <div><dt>무료 오픈소스입니다</dt><dd>MIT 라이선스로 공개합니다. 코드와 변경 이력은 GitHub에서 볼 수 있습니다.</dd></div>
+          <div><dt>바꾼 부분만 저장합니다</dt><dd>화면 파일을 통째로 다시 쓰지 않습니다. 고친 태그만 바뀌므로 Git에서 비교하기 쉽습니다.</dd></div>
+          <div><dt>제품 파일을 담지 않습니다</dt><dd>컴포넌트 정보와 빌드 도구는 PC에 설치된 제품에서 읽습니다. 사용 권한이 있는 설치본을 사용해 주세요.</dd></div>
         </dl>
-        <a class="more" href="https://github.com/castle-bird/ForWebsquare5/blob/main/docs/FEATURES.md">전체 기능 보기</a>
       </div>
-    </section>
-
-    <section id="start" class="wrap section start">
-      <h2>시작하기</h2>
-      <ol>
-        <li>
-          <h3>확장을 설치합니다</h3>
-          <p>VS Code 확장 탭에서 ForWebsquare5를 검색하거나 명령을 실행하세요. <a href="https://github.com/castle-bird/ForWebsquare5/releases/latest">VSIX 파일</a>로도 설치할 수 있습니다.</p>
-          <div class="command">
-            <code id="install-command">code --install-extension castle-bird.for-websquare5</code>
-            <button type="button" id="copy-command" hidden>복사</button>
-          </div>
-          <p id="copy-status" class="sr" role="status"></p>
-        </li>
-        <li>
-          <h3>프로젝트를 엽니다</h3>
-          <p><code>websquare/config.xml</code>이 있는 프로젝트와, 사용 권한이 있는 WebSquare5 설치본(Eclipse 또는 WebSquare Studio)이 필요합니다.</p>
-        </li>
-        <li>
-          <h3>화면 XML을 클릭합니다</h3>
-          <p>디자이너가 바로 열립니다. 설치본을 찾지 못하면 폴더를 고르라고 안내합니다. <a href="https://github.com/castle-bird/ForWebsquare5#설치">환경 설정 보기</a></p>
-        </li>
-      </ol>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <p>Inswave Systems의 공식 제품이 아닌 비공식 확장입니다.</p>
+      <p>Inswave Systems와 TOBESOFT의 공식 제품이 아닌 비공식 확장입니다.</p>
       <nav aria-label="프로젝트 링크">
-        <a href="https://github.com/castle-bird/ForWebsquare5/blob/main/LICENSE">MIT License</a>
-        <a href="https://github.com/castle-bird/ForWebsquare5/issues">문제 제보</a>
+        <a href="https://github.com/castle-bird/ForWebsquare5/issues">ForWebsquare5 문의</a>
+        <a href="https://github.com/castle-bird/ForNexacroN/issues">ForNexacroN 문의</a>
+        <a href="https://github.com/castle-bird">GitHub</a>
       </nav>
     </div>
   </footer>
