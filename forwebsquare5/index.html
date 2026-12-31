@@ -47,14 +47,24 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "castle-bird", "item": "https://castle-bird.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "ForWebsquare5", "item": "https://castle-bird.github.io/forwebsquare5/" }
+    ]
+  }
+  </script>
   <script src="../main.js" defer></script>
 </head>
 <body class="w">
   <header class="top"><div class="wrap">
-    <a class="brand" href="../index.html">castle-bird</a>
+    <a class="brand" href="../">castle-bird</a>
     <nav aria-label="주 메뉴">
-      <a class="w" href="../forwebsquare5/index.html" aria-current="page">ForWebsquare5</a>
-      <a class="n" href="../fornexacron/index.html">ForNexacroN</a>
+      <a class="w" href="../forwebsquare5/" aria-current="page">ForWebsquare5</a>
+      <a class="n" href="../fornexacron/">ForNexacroN</a>
       <a class="gh" href="https://github.com/castle-bird">GitHub</a>
     </nav>
   </div></header>
@@ -76,7 +86,8 @@
       <figure class="clip"><video src="../assets/websquare5/design.mp4" poster="../assets/websquare5/design.jpg" width="1280" height="760" aria-label="팔레트에서 버튼을 넣고 글자와 class를 바꿉니다. 바뀐 태그는 Source에서 바로 확인합니다." muted loop playsinline controls preload="none"></video></figure>
     </div></section>
 
-    <section class="wrap section features" aria-label="주요 기능">
+    <section class="wrap section features" aria-labelledby="features-title">
+      <h2 class="sr" id="features-title">주요 기능</h2>
       <article class="feature">
         <div><h3>Script</h3><p>WebSquare API와 프로젝트 공통 JS를 자동완성하고, 설명과 파라미터를 바로 보여 줍니다. F12로 정의까지 이동합니다.</p></div>
         <figure class="clip"><video src="../assets/websquare5/script.mp4" poster="../assets/websquare5/script.jpg" width="1280" height="760" aria-label="공통 JS 함수를 자동완성하고, 파라미터 설명을 보면서 채웁니다." muted loop playsinline controls preload="none"></video></figure>
@@ -129,7 +140,7 @@
     <aside class="wrap other n">
       <span class="tile"><img src="../assets/nexacron/logo.svg" alt="" width="210" height="162"></span>
       <p>넥사크로 N을 쓰신다면 같은 방식으로 일하는 ForNexacroN이 있습니다.</p>
-      <a class="button line" href="../fornexacron/index.html">ForNexacroN 보기</a>
+      <a class="button line" href="../fornexacron/">ForNexacroN 보기</a>
     </aside>
   </main>
 

@@ -1,3 +1,8 @@
+// 파일을 직접 열어 볼 때는 폴더 주소가 목록으로 열리므로 index.html을 붙인다
+if (location.protocol === 'file:') {
+  for (const link of document.querySelectorAll('a[href^="."][href$="/"]')) link.href += 'index.html';
+}
+
 // 영상: 화면에 보일 때만 재생하고, 움직임을 줄이도록 설정한 사람에게는 자동으로 재생하지 않는다
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const icons = '<svg class="stop" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>';
